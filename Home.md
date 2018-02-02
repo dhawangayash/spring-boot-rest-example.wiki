@@ -11,7 +11,7 @@
 
 
 
-Characteristics of the system (Assumptions made)
+## Characteristics of the system (Assumptions made)
 - Write heavy system
 - Security concerns
 - Data size is heterogeneous
