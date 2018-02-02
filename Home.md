@@ -4,7 +4,7 @@
  spring boot - ehcache - unix machine - s3 url path for local storage to simulate disk
 
 ### Write heavy system
-    System is a write heavy system 
+System is a write heavy system 
      - though of using a message queue but figured since the number of writes are
     fewer than a big data system figured just use strong hashing algorithm and go to the same machine.
      - use a master slave concept to replicate disk.
